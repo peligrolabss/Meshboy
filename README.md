@@ -1,6 +1,8 @@
 # Meshboy
 Meshboy by @peligro_vega : Un plugin FFGL para Resolume (Windows) que carga tus modelos 3D y los controla como cualquier otro efecto: con timeline, FFT, MIDI u OSC.
 
+Se instala copiando el archivo Meshboy.dll a la carpeta de EXTRA EFFECTS de Resolume, normalmente en C:\Users\TUNOMBRE\Documents\Resolume Arena\Extra Effects
+
 Formatos que soporta
 • FBX
 • OBJ
